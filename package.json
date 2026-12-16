@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "ava": "^8.6.0",
-    "browser-ava": "^2.3.78",
+    "browser-ava": "^2.3.79",
     "c8": "^12.0.0",
     "documentation": "^14.0.3",
     "repository-provider-test-support": "^5.0.33",
